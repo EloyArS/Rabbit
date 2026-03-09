@@ -1,4 +1,4 @@
-# RabbitMQ: Work Queues (Tutorial 2) 🚀
+# RabbitMQ
 
 Este proyecto implementa una **Cola de Trabajo (Work Queue)** utilizando Node.js y RabbitMQ. El objetivo es distribuir tareas pesadas entre múltiples trabajadores (workers), garantizando que ningún mensaje se pierda si un componente falla.
 
